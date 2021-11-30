@@ -1,0 +1,1 @@
+![Node / enclave interaction](https://obscuronet.github.io/obscuro-project/assets/20211122/IMG20211122133414.jpg)
