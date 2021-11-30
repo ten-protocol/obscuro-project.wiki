@@ -1,3 +1,3 @@
 Welcome to the project wiki!
 
-Check out our DesignSessions.
+Check out our [[Design Sessions|DesignSessions]].
