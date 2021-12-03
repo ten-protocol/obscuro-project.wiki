@@ -29,6 +29,6 @@ genesis.json file
 }
 `
 
-geth --nodiscover --port 30303 --datadir data-0 --rpc --rpcaddr 0.0.0.0 --rpcport 8001 --rpccorsdomain "*" --rpcapi "personal,db,eth,net,web3,txpool,miner" --networkid 0 --allow-insecure-unlock --unlock 0 --password <(echo -n "password") --verbosity 5 --mine --minerthreads 1
+geth --nodiscover --port 30303 --datadir data-0 --rpc --rpcaddr 0.0.0.0 --rpcport 8001 --rpccorsdomain "*" --rpcapi "personal,db,eth,net,web3,txpool,miner" --networkid 0 --allow-insecure-unlock --unlock 0 --password <(echo -n "password") --verbosity 5 --mine --miner.threads 1 --miner.etherbase 9A3694203997a240B4ba201C5B564782c7b29a60 --syncmode full console
 
-geth --nodiscover --port 30304 --datadir data-1 --rpc --rpcaddr 0.0.0.0 --rpcport 8002 --rpccorsdomain "*" --rpcapi "personal,db,eth,net,web3,txpool,miner" --networkid 0 --allow-insecure-unlock --unlock 1 --password <(echo -n "password") --verbosity 5 --mine --minerthreads 1
+geth --nodiscover --port 30304 --datadir data-1 --rpc --rpcaddr 0.0.0.0 --rpcport 8002 --rpccorsdomain "*" --rpcapi "personal,db,eth,net,web3,txpool,miner" --networkid 0 --allow-insecure-unlock --unlock 1 --password <(echo -n "password") --verbosity 5 --mine --miner.threads 1 --miner.etherbase eC8ACa65D892890546952FA0dE42fCD571281Bd8 --syncmode full console
