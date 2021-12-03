@@ -2,6 +2,7 @@ Key 0:   0x19c3B1eD2a4c379b3269496b6ddEaEA91349B675
 Key 1:   0x25CDEab807b58eAcAEe9282a3607B82F893b4204
 
 genesis.json file
+
 `
 {
   "config": {
