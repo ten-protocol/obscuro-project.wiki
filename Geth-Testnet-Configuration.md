@@ -1,5 +1,5 @@
-```
 # Obscuro.json (note that extraData contains both sealer addresses)
+```json
 {
   "config": {
     "chainId": 888,
@@ -40,14 +40,17 @@
 ```
 
 # For Bootnode:
+```
 ~/go/bin/bootnode -nodekey bootnode.key -verbosity 4 -addr 127.0.0.1:30301
+```
 
 Output:
+```
 enode://6791c3219031b1b733d1782fded16de3d6e329e8e83d0d0ef3f306b331b2d904607efca281915b05d5ade1e8702af230bb559d26f7a0e442c3f4193c20bdfa0d@127.0.0.1:0?discport=30301
-
+```
 
 # For Node 0:
-
+```
 rm -rf node-1/data/geth/
 rm -rf node-1/data/history
 ~/go/bin/geth init obscuro.json --datadir node-1/data/
@@ -63,8 +66,10 @@ rm -rf node-1/data/history
 --snapshot=false 
 --bootnodes "enode://6791c3219031b1b733d1782fded16de3d6e329e8e83d0d0ef3f306b331b2d904607efca281915b05d5ade1e8702af230bb559d26f7a0e442c3f4193c20bdfa0d@127.0.0.1:0?discport=30301" 
 console
+```
 
 This worked:
+```
 ~/go/bin/geth 
 --datadir node-0/data 
 --syncmode full 
@@ -76,10 +81,10 @@ This worked:
 --snapshot=true 
 --nodiscover 
 console
-	
+```	
 	
 # For Node 1:
-
+```
 rm -rf node-1/data/geth/
 rm -rf node-1/data/history
 ~/go/bin/geth init obscuro.json --datadir node-1/data/
@@ -96,8 +101,10 @@ rm -rf node-1/data/history
 --bootnodes "enode://6791c3219031b1b733d1782fded16de3d6e329e8e83d0d0ef3f306b331b2d904607efca281915b05d5ade1e8702af230bb559d26f7a0e442c3f4193c20bdfa0d@127.0.0.1:0?discport=30301" 
 --ipcdisable 
 console
+```
 
 This worked:
+```
 ~/go/bin/geth 
 --datadir node-1/data 
 --syncmode full 
@@ -109,6 +116,9 @@ This worked:
 --snapshot=false 
 --nodiscover 
 console
+```
 
 Then:
+```
 admin.addPeer("enode::__node0__")
+```
