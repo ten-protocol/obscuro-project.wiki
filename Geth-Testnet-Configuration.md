@@ -1,3 +1,4 @@
+```
 # Obscuro.json (note that extraData contains both sealer addresses)
 {
   "config": {
@@ -36,7 +37,7 @@
   "parentHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
   "baseFeePerGas": null
 }
-
+```
 
 # For Bootnode:
 ~/go/bin/bootnode -nodekey bootnode.key -verbosity 4 -addr 127.0.0.1:30301
