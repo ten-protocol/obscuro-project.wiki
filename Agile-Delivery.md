@@ -1,15 +1,21 @@
 ## Sprint Planning
 
-### 2021-11-30 Sprint 1 Planning
-![Sprint 1](https://github.com/obscuronet/obscuro-project/blob/main/assets/agile-delivery/sprint1planning.png)
-
-### 2021-12-07 Sprint 2 Planning
-![Sprint 2](https://github.com/obscuronet/obscuro-project/blob/main/assets/agile-delivery/sprint2planning.jpg)
+### 2022-01-25 Sprint 8 Planning
+![Sprint 3](https://github.com/obscuronet/obscuro-project/blob/main/assets/agile-delivery/sprint8planning.jpg)
 
 ### 2021-12-14 Sprint 3 Planning
 ![Sprint 3](https://github.com/obscuronet/obscuro-project/blob/main/assets/agile-delivery/sprint3planning.jpg)
 
+### 2021-12-07 Sprint 2 Planning
+![Sprint 2](https://github.com/obscuronet/obscuro-project/blob/main/assets/agile-delivery/sprint2planning.jpg)
+
+### 2021-11-30 Sprint 1 Planning
+![Sprint 1](https://github.com/obscuronet/obscuro-project/blob/main/assets/agile-delivery/sprint1planning.png)
+
 ## Retrospectives
+
+### 2022-01-13 VC Conversations Retro
+![VC Retro](https://github.com/obscuronet/obscuro-project/blob/main/assets/agile-delivery/vc-retro.jpg)
 
 ### 2021-11-28 Obscuro Whitepaper Retro
 
@@ -49,6 +55,3 @@
 * Merge hell; * Only needed one PR to fix; * Declared ourselves done too quickly; * Good to see the monolith broken up; * Relative page inclusion caused issues
      * ACTION: last minute changes should be owned by an individual.
      * ACTION: whitepaper structure discussion should happen earlier in the sequence. Putting WP on the wall helped enormously. Replicate when it comes to the design.
-
-### 2022-01-13 VC Conversations Retro
-![VC Retro](https://github.com/obscuronet/obscuro-project/blob/main/assets/agile-delivery/vc-retro.jpg)
