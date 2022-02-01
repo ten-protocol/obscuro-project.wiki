@@ -1,5 +1,7 @@
 ## Knowledgebase
 #### [FAQs](https://github.com/obscuronet/obscuro-project/wiki/Obscuro-Knowledgebase#faq)
+## Community
+#### [How you can help](https://github.com/obscuronet/obscuro-project/wiki/Community-Help)
 ## Designs and Thinking
 #### [Whitepaper](https://github.com/obscuronet/obscuro-project/wiki/Obscuro-Whitepaper)
 #### [Design Sessions](https://github.com/obscuronet/obscuro-project/wiki/Design-Sessions)
