@@ -6,4 +6,5 @@
 #### [Whitepaper](https://github.com/obscuronet/obscuro-project/wiki/Obscuro-Whitepaper)
 #### [Design Sessions](https://github.com/obscuronet/obscuro-project/wiki/Design-Sessions)
 ## Delivery
+#### [Roadmap](https://github.com/obscuronet/obscuro-project/wiki/Obsuro-Roadmap)
 #### [Agile Delivery](https://github.com/obscuronet/obscuro-project/wiki/Agile-Delivery)
