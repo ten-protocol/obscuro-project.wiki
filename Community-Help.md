@@ -68,6 +68,6 @@ Take a look. If you spot something you would like to take on then head over to t
 
 **What should our community be called?:** We need an identity, help us define it.
 
-**Create an NFT portfolio for Obscuro:** Let's design and issue the best NFT collection out there.
+**Create an NFT portfolio for Obscuro:** Let's design a unique NFT collection representative of Obscuro.
 
 **Competition ideas:** Suggest competitions and prizes to help the community stay engaged with Obscuro. Who knows, perhaps it will run on Obscuro.
