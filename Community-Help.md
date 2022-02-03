@@ -18,7 +18,7 @@ Take a look. If you spot something you would like to take on then head over to t
 
 **Use case write up:** identification of and an easy-to-read explanation of top use cases for Obscuro
 
-**Conference talks:** identification of conferences on a global scale where Obscuro is a highly relevant topic for conference attendees and where a speaking opportunity is forthcoming. Arrange for member of Obscuro team to be there.
+**Conference talks:** identification of conferences on a global scale where Obscuro is a highly relevant topic for conference attendees and where a speaking opportunity is forthcoming. Arrange for members of Obscuro team to be there.
 
 **Hackathons:** submit ideas of Obscuro developer hackathons. Arrange regional hackathons.
 
@@ -27,7 +27,7 @@ Take a look. If you spot something you would like to take on then head over to t
 ## Technical Activities
 **Improve whitepaper:** review and submit PRs to enrich and improve the whitepaper including the diagrams
 
-**Specific pieces of work:** coming soon! Will be labelling in GitHub as specific piece of development work.
+**Specific pieces of work:** coming soon! Will be labelling in GitHub as specific pieces of development work.
 
 **Write tests:** submit PRs to robustly test Obscuro code
 
@@ -50,9 +50,9 @@ Take a look. If you spot something you would like to take on then head over to t
 
 **Increase engagement with Telegram and Disord users:** Help build momentum and excitement around Obscuro by raising the level of engagement on the major DeFi social channels.
 
-**Review Obscuro tokenomics:** Modelling tokenomics for a L2 like Obscuro is non trivial plus there are cultural and ethical considerations to overlay. Help make the tokenomics approach viable and sustainable.
+**Review Obscuro tokenomics:** Modelling tokenomics for a L2 like Obscuro is non-trivial plus there are cultural and ethical considerations to overlay. Help make the tokenomics approach viable and sustainable.
 
-**Review blog posts:** Spot the typos, delete the superfluous and check the narrative to make Obscuro blog posts a high quality experience.
+**Review blog posts:** Spot the typos, delete the superfluous and check the narrative to make Obscuro blog posts a high-quality experience.
 
 **Research competitors:** Privacy in DeFi is huge and it’s going to get bigger. Who else is building privacy for DeFi? What design choices are they making and why? Is there a partnership opportunity? How can we join forces to accelerate the privacy conversations with regulators?
 
@@ -66,6 +66,8 @@ Take a look. If you spot something you would like to take on then head over to t
 
 **Create a tagline for Obscuro:** Obscuro needs you! Because there is no tagline.
 
-**Create an NFT portfolio for Obscuro:** Give Obscuro lovers something a little special and very unique.
+**What should our community be called?:** We need an identity, help us define it.
+
+**Create an NFT portfolio for Obscuro:** Let's design and issue the best NFT collection out there.
 
 **Competition ideas:** Suggest competitions and prizes to help the community stay engaged with Obscuro. Who knows, perhaps it will run on Obscuro.
