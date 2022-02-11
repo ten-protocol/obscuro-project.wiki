@@ -1,15 +1,14 @@
 # 📢 A call for help from the Obscuro community 📢
 
-Obscuro will evolve to be the DeFi privacy solution it hopes to be through the strength and dedication of the Obscuro community. Listed below are a bundle of activities you can do to help out the Obscuro community.
+Obscuro will evolve to be the Ethereum privacy solution it hopes to be through the strength and dedication of the Obscuro community. Listed below are a bundle of activities you can do to help out the Obscuro community.
 
-Take a look. If you spot something you would like to take on then head over to the [Obscuro Project public repo](https://github.com/obscuronet/obscuro-project/issues) and create a new GitHub issue and assign it to yourself.
+Take a look. If you spot something you would like to take on then reach out to the team or join one of the community calls
 
-## Educational Activities
 **Meetups:** run local Obscuro meetups to explain the use cases, help educate the DeFi community on the Obscuro design and technology choices and build community interest. Call for Action for meetup audience to be subscribing to Obscuro Discord / Telegram / Twitter and (stretch goal) become a contributor.
 
 **Blog posts:** give context to the Obscuro solution and help educate the DeFi community on the Obscuro design and technology choices.
 
-**AMAs:** organise and promote AMAs for Obscuro. Very knowledgeable contributors in the Obscuro community to answer questions from others. Expect this to have at least one member of the Obscuro core team to attend.
+**Review blog posts:** Spot the typos, delete the superfluous and check the narrative to make Obscuro blog posts a high-quality experience.
 
 **Explainer videos**
 * How Obscuro works: a 2 minute explainer video on how Obscuro works
@@ -24,7 +23,6 @@ Take a look. If you spot something you would like to take on then head over to t
 
 **Technical documentation:** write and / or review technical documentation in the public domain for Obscuro.
 
-## Technical Activities
 **Improve whitepaper:** review and submit PRs to enrich and improve the whitepaper including the diagrams
 
 **Specific pieces of work:** coming soon! Will be labelling in GitHub as specific pieces of development work.
@@ -41,18 +39,13 @@ Take a look. If you spot something you would like to take on then head over to t
 
 **Create visual representation of POBI:** help community members better understand POBI
 
-## Community Engagement and Outreach
 **What do community builders think we need?** Explain what helps build community and why. Suggest actions (like this one) to grow the Obscuro community and bring contributors to the project.
 
 **Design merchandise:** Design some awesome merch to show off at hackathons and meetups.
 
-**Increase number of Telegram and Discord users:** Having a large following on the major DeFi social channels is not the be-all-and-end-all but it does help grow awareness in Obscuro and provide more voices for feedback.
-
-**Increase engagement with Telegram and Disord users:** Help build momentum and excitement around Obscuro by raising the level of engagement on the major DeFi social channels.
+**Increase engagement with Telegram and Disord users:** Help build momentum and excitement around Obscuro by raising the level of engagement on the major blockchain social channels.
 
 **Review Obscuro tokenomics:** Modelling tokenomics for a L2 like Obscuro is non-trivial plus there are cultural and ethical considerations to overlay. Help make the tokenomics approach viable and sustainable.
-
-**Review blog posts:** Spot the typos, delete the superfluous and check the narrative to make Obscuro blog posts a high-quality experience.
 
 **Research competitors:** Privacy in DeFi is huge and it’s going to get bigger. Who else is building privacy for DeFi? What design choices are they making and why? Is there a partnership opportunity? How can we join forces to accelerate the privacy conversations with regulators?
 
