@@ -44,7 +44,7 @@ Take a look. If you spot something you would like to take on then head over to t
 ## Community Engagement and Outreach
 **What do community builders think we need?** Explain what helps build community and why. Suggest actions (like this one) to grow the Obscuro community and bring contributors to the project.
 
-**Design merchandise:** Design some awesome merch for Obscuro lovers to show off at hackathons and meetups.
+**Design merchandise:** Design some awesome merch to show off at hackathons and meetups.
 
 **Increase number of Telegram and Discord users:** Having a large following on the major DeFi social channels is not the be-all-and-end-all but it does help grow awareness in Obscuro and provide more voices for feedback.
 
