@@ -97,6 +97,14 @@ Yes. One of the problems L2s have when it comes to NFTs is the slow withdrawal t
 
 Transactions on Obsuro are paid for using OBX, the native utility token of the network. The payment covers the cost of nodes running the network.
 
+## What is the OBX token used for?
+
+OBX has four utilities:
+1. To provide a block reward to incentivise users to operate Obscuro nodes during bootstrapping of the Obscuro network.
+1. A medium in which users can pay fees and node operators can pay their stake and receive rewards to cover operational costs.
+1. A means to vote on proposals for changes to Obscuro via a governance model.
+1. A means to fund and incentivise the ongoing development of the Obscuro ecosystem via development opportunities, grants and competitions.
+
 ## How can I contribute to the Obscuro project?
 
 * [Join the team](https://whitepaper.obscu.ro/about/join-the-team.html). We're currently hiring!
