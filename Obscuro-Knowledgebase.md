@@ -103,4 +103,4 @@ Transactions on Obsuro are paid for using OBX, the native utility token of the n
 
 * Contribute to our [open-source efforts](https://github.com/obscuronet)
 
-* Join the discussion on [Telegram](https://t.me/obscuronet)
+* Join the discussion on [Discord](https://discord.gg/7pkKv2Tyfn)
