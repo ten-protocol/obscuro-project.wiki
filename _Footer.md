@@ -1,4 +1,4 @@
 **Join Us** 
 
-[Telegram](https://t.me/obscuronet) | [Twitter](https://twitter.com/obscuronet)
+[Discord](https://discord.gg/7pkKv2Tyfn) | [Twitter](https://twitter.com/obscuronet)
 
