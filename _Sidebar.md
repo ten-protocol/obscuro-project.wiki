@@ -4,8 +4,8 @@
 #### [How you can help](https://github.com/obscuronet/obscuro-project/wiki/Community-Help)
 ## Designs and Thinking
 #### [Whitepaper](https://github.com/obscuronet/obscuro-project/wiki/Obscuro-Whitepaper)
+#### [Tokenomics Proposal](https://github.com/obscuronet/obscuro-project/wiki/Tokenomics)
 #### [Ask Me Anything](https://github.com/obscuronet/obscuro-project/wiki/Ask-Me-Anything-Recordings)
-#### [Design Sessions](https://github.com/obscuronet/obscuro-project/wiki/Design-Sessions)
 ## Branding
 #### [Logos and Colours](https://github.com/obscuronet/obscuro-project/wiki/Logos-and-Colours)
 ## Delivery
