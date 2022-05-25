@@ -1,0 +1,1 @@
+Click [here](https://github.com/obscuronet/obscuro-project/blob/main/assets/docs/Obscuro%20Seed%20Investment%20Pitch.zip) for the Obscuro Pitch Deck (password protected).
