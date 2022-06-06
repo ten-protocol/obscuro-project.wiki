@@ -69,7 +69,20 @@ Or,
 
      `sudo apt update`
 
-     `sudo apt-get install libsgx-epid libsgx-quote-ex libsgx-dcap-ql`
+     `sudo apt-get install libsgx-epid libsgx-quote-ex libsgx-dcap-ql libsgx-enclave-common libsgx-urts sgx-aesm-service libsgx-uae-service autoconf libtool libprotobuf-dev`
+
+## Verify Your SGX Installation
+_PLACEHOLDER_
+
+## Uninstall
+1. Run the uninstall shell script:
+
+     `sudo /opt/intel/sgxdriver/uninstall.sh`
+
+1. Uninstall the rest of the dependencies:
+
+     `sudo apt purge -y libsgx-enclave-common libsgx-enclave-common-dev libsgx-urts sgx-aesm-service libsgx-uae-service libsgx-launch libsgx-aesm-launch-plugin libsgx-ae-le`
+
      
 
 # Joining Testnet as a Validator Node
