@@ -1,13 +1,77 @@
-# Introduction
 Follow the steps below to create a new Obscuro node and join the Obscuro Testnet.
 
-Obscuro makes use of Intel's Software Guard Extension (SGX) capability to achieve full computational privacy. The Obscuro [Whitepaper](https://whitepaper.obscu.ro) provides the full detail. As a result there are some hardware compatibility requirements and the Intel SGX driver and SGX Platform Software (PSW). The PSW is the body of code and utilities which provide enclave interaction, mediate the provisioning of cryptographic keys and support the transmission and receipt of remote attestation quotes. 
+# Introduction
+
+Obscuro makes use of Intel's Software Guard Extension (SGX) capability to achieve full computational privacy. (see the [Obscuro Whitepaper](https://whitepaper.obscu.ro) for full details). As a result there are some hardware compatibility requirements and the Intel SGX driver and SGX Platform Software (PSW) has to be installed.
+
+An attestation process initiated when the node wants to join the Obscuro testnet verifies the node is running a genuine SGX enclave and that it is patched and not vulnerable to any known exploits. The steps below include a means of checking the outcome of the attestation process to avoid a failure at the point of joining the Testnet.
+
+## Prerequisites
+* Ubuntu 18.04
+* URL to the most recent SGX driver .bin file, available from https://download.01.org/intel-sgx/sgx-linux/. For example https://download.01.org/intel-sgx/sgx-linux/2.16/distro/ubuntu18.04-server/sgx_linux_x64_driver_2.11.054c9c4c.bin
+
+Either,
+* Computer hardware running an Intel Xeon CPU with Intel SGX capability (use [Intel's Production Specification advanced search page](https://ark.intel.com/content/www/us/en/ark/search/featurefilter.html?productType=873) to confirm compatible processors)
+* Enable Intel Software Guard Extension in the BIOS menu
+* Disable Secure Boot in the BIOS menu
+
+Or,
+* Azure Confidential Computing virtual machine. By default these use Intel SGX capable processors.
 
 # Joining Testnet as an Aggregator Node
-## Prerequisites
-ppp
+## Install SGX
+1. Update the system and install required components:
+
+     `sudo apt update`
+
+     `sudo apt upgrade`
+
+     `sudo apt-get install make gcc wget`
+
+1. Download SGX driver:
+
+     `wget "<the URL recorded as part of prerequisites above>"`
+
+1. Set protections to allow for the .bin file execution:
+
+     `chmod +x sgx_linux_x64_driver_<driver version taken from driver download URL>.bin`
+
+1. Install the driver:
+
+     `sudo ./sgx_linux_x64_driver_<driver version taken from driver download URL>.bin`
+
+1. Create or update remount-dev-exec.service to remove /dev as exec and at system startup:
+
+     `sudo nano /etc/systemd/system/remount-dev-exec.service`
+
+     Paste in the following and press Ctrl+O to write the contents and Ctrl+X to exit nano
+
+          [Unit]
+          Description=Remount /dev as exec to allow AESM service to boot and load enclaves into SGX
+
+          [Service]
+          Type=oneshot
+          ExecStart=/bin/mount -o remount,exec /dev
+          RemainAfterExit=true
+
+          [Install]
+          WantedBy=multi-user.target
+
+     `sudo systemctl enable remount-dev-exec`
+
+     `sudo systemctl start remount-dev-exec`
+
+1. Configure the system to run an Intel SGX application:
+
+     `echo 'deb [arch=amd64] https://download.01.org/intelsgx/sgx_repo/ubuntu bionic main' | sudo tee /etc/apt/sources.list.d/intel-sgx.list `
+
+     `wget -qO - https://download.01.org/intelsgx/sgx_repo/ubuntu/intel-sgx-deb.key | sudo apt-key add`
+
+     `sudo apt update`
+
+     `sudo apt-get install libsgx-epid libsgx-quote-ex libsgx-dcap-ql`
+     
 
 # Joining Testnet as a Validator Node
-## Prerequisites
 _PLACEHOLDER_
 
