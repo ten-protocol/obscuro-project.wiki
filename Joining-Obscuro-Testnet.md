@@ -1,4 +1,4 @@
-Follow the steps below to create a new Obscuro node and join the Obscuro Testnet.
+Follow the steps below to create a new Obscuro node using Docker and join the Obscuro Testnet.
 
 # Introduction
 
@@ -72,6 +72,9 @@ Or,
      `sudo apt-get install libsgx-epid libsgx-quote-ex libsgx-dcap-ql libsgx-enclave-common libsgx-urts sgx-aesm-service libsgx-uae-service autoconf libtool libprotobuf-dev`
 
 ## Verify Your SGX Installation
+_PLACEHOLDER_
+
+## Join Your Node to the Testnet
 _PLACEHOLDER_
 
 ## Uninstall
