@@ -74,7 +74,7 @@ Or,
 ## Verify Your SGX Installation
 _PLACEHOLDER_
 
-## Join Your Node to the Testnet
+## Join Your Node to Obscuro Testnet
 _PLACEHOLDER_
 
 ## Uninstall
