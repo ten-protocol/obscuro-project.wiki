@@ -70,7 +70,6 @@ Or,
      sudo apt update
      sudo apt-get install libsgx-epid libsgx-quote-ex libsgx-dcap-ql libsgx-enclave-common libsgx-urts sgx-aesm-service libsgx-uae-service autoconf libtool libprotobuf-dev
      ```
-
 ## Verify Your SGX Installation
 _PLACEHOLDER_
 
@@ -121,8 +120,17 @@ This command downloads a test image and runs it in a container. When the contain
 
 Docker Engine is installed and running. The `docker` group is created but no users are added to it. You need to use `sudo` to run Docker commands. 
 
-### Configure Docker to start on boot
+### Create the docker-compose file
+_PLACEHOLDER_ Required?
 
+## Start Edgeless Database
+_PLACEHOLDER_
+
+## Start Enclave
+_PLACEHOLDER_
+
+## Start Host
+_PLACEHOLDER_
 
 ## Join Your Node to Obscuro Testnet
 _PLACEHOLDER_
