@@ -10,4 +10,3 @@
 #### [Logos and Colours](https://github.com/obscuronet/obscuro-project/wiki/Logos-and-Colours)
 ## Delivery
 #### [Roadmap](https://github.com/obscuronet/obscuro-project/wiki/Obsuro-Roadmap)
-#### [Agile Delivery](https://github.com/obscuronet/obscuro-project/wiki/Agile-Delivery)
