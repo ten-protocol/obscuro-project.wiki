@@ -160,9 +160,7 @@ _PLACEHOLDER_
 
 2. Run the Docker image as a container where `XXX` is the port on which to expose the enclave service's RPC endpoints on the local machine, and `YYY` is the public IP address of your node:
 
-     `sudo docker run -e OE_SIMULATION=0 --privileged -v /dev/sgx:/dev/sgx -p XXX:11000/tcp obscuro_enclave --hostID YYY --address :11000`
-
-**TODO:** enable attestation
+     `sudo docker run -e OE_SIMULATION=0 --privileged -v /dev/sgx:/dev/sgx -p XXX:11000/tcp obscuro_enclave --hostID YYY --address :11000 --willAttest=true`
 
 ## Start Host
 _PLACEHOLDER_
