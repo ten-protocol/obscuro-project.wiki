@@ -1,14 +1,21 @@
 # Introduction to Obscuro Testnet
-The Obscuro Testnet is the destination for application developers, builders and node operators who want to migrate their Ethereum smart contracts to Obscuro, familiarise themselves with running an Obscuro node or to simply understand more about how Obscuro works.
+The Obscuro Testnet is the number 1 destination for application developers, builders and node operators who want to migrate their Ethereum smart contracts to a privacy preserving layer 2. With Obscuro Testnet you can familiarise yourselves with deploying apps, running an Obscuro node or simply understand more about how Obscuro works.
 
-The Testnet release schedule has been intentionally designed to make new features available as soon as possible which means you can expect frequent updates. These updates will be communicated [here](https://
+The Testnet release schedule has been intentionally designed to make new features available as soon as possible. This means you can expect frequent updates which will be communicated [here](https://github.com/obscuronet/obscuro-project/wiki/Testnet-Changelog). The trade-off is that in the early days Testnet will have some sharp edges and unexpected surprises. More specifically, whilst Testnet is in its infancy:
+* Obscuro Testnet will crash from time to time
+* When Obscuro Testnet crashes expect to lose everything
+* Obscuro Testnet code has not been audited (mainnet code will be audited prior to launch) so expect to see code which is yet to be optimised
+
+All Obscuro code is intentionally under an open source licence. If you see something you think could be improved or reworked feel free to submit a PR in the [go-obscuro repo](https://github.com/obscuronet/go-obscuro). 
+
+As you would expect from a Testnet, OBX tokens issued on Obscuro Testnet have no value and gas fees will be zero.
 
 To indicate your interest in Testnet prior to it being available please complete the [form](https://obscu.ro/testnet) on the Obscuro website.
 
 # Joining Obscuro Testnet
 Follow the steps below to create a new Obscuro node using Docker and join the Obscuro Testnet.
 
-Obscuro makes use of Intel's Software Guard Extension (SGX) capability to achieve full computational privacy. (see the [Obscuro Whitepaper](https://whitepaper.obscu.ro) for full details). As a result there are some hardware compatibility requirements and the Intel SGX driver and SGX Platform Software (PSW) has to be installed.
+Obscuro makes use of Intel's Software Guard Extension (SGX) capability to achieve full computational privacy (see the [Obscuro Whitepaper](https://whitepaper.obscu.ro) for full details). As a result there are some hardware compatibility requirements and the Intel SGX driver and SGX Platform Software (PSW) has to be installed.
 
 An attestation process initiated when the node wants to join the Obscuro testnet verifies the node is running a genuine SGX enclave and that it is patched and not vulnerable to any known exploits. The steps below include a means of checking the outcome of the attestation process to avoid a failure at the point of joining the Testnet.
 
