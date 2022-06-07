@@ -12,6 +12,9 @@ As you would expect from a Testnet, OBX tokens issued on Obscuro Testnet have no
 
 To indicate your interest in Testnet prior to it being available please complete the [form](https://obscu.ro/testnet) on the Obscuro website.
 
+# Deploying Your Smart Contract to Obscuro Testnet
+_PLACEHOLDER_
+
 # Joining Obscuro Testnet
 Follow the steps below to create a new Obscuro node using Docker and join the Obscuro Testnet.
 
