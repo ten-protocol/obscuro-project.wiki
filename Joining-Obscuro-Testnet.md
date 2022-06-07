@@ -127,7 +127,17 @@ _PLACEHOLDER_ Required?
 _PLACEHOLDER_
 
 ## Start Enclave
-_PLACEHOLDER_
+1. Create a Docker image for the enclave service to run in SGX:
+
+     `wget https://github.com/obscuronet/go-obscuro/blob/main/dockerfiles/enclave.Dockerfile`
+
+     `sudo docker build -t obscuro_enclave -f enclave.Dockerfile .`
+
+TODO: error generated `Error response from daemon: dockerfile parse error line 8: unknown instruction: <!DOCTYPE`
+
+2. Run the Docker image as a container where `XXX` is the port on which to expose the enclave service's RPC endpoints on the local machine, and `YYY` is the public IP address of your node:
+
+     `sudo docker run -e OE_SIMULATION=0 --privileged -v /dev/sgx:/dev/sgx -p XXX:11000/tcp obscuro_enclave --hostID YYY --address :11000`
 
 ## Start Host
 _PLACEHOLDER_
