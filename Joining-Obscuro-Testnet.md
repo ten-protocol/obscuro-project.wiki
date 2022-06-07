@@ -127,13 +127,26 @@ _PLACEHOLDER_ Required?
 _PLACEHOLDER_
 
 ## Start Enclave
+1. Create a Dockerfile so the Docker image can be created:
+
+     `sudo nano enclave.Dockerfile`
+
+     Paste in the following and press Ctrl+O to write the contents and Ctrl+X to exit nano
+
+     ```
+     FROM ghcr.io/edgelesssys/ego-dev:latest
+
+     RUN git clone https://github.com/obscuronet/obscuro-playground
+     RUN cd obscuro-playground/go/obscuronode/enclave/main && ego-go build && ego sign main
+
+     ENV OE_SIMULATION=1
+     ENTRYPOINT ["ego", "run", "obscuro-playground/go/obscuronode/enclave/main/main"]
+     EXPOSE 11000
+     ```
+
 1. Create a Docker image for the enclave service to run in SGX:
 
-     `wget https://github.com/obscuronet/go-obscuro/blob/main/dockerfiles/enclave.Dockerfile`
-
      `sudo docker build -t obscuro_enclave -f enclave.Dockerfile .`
-
-TODO: error generated `Error response from daemon: dockerfile parse error line 8: unknown instruction: <!DOCTYPE`
 
 2. Run the Docker image as a container where `XXX` is the port on which to expose the enclave service's RPC endpoints on the local machine, and `YYY` is the public IP address of your node:
 
