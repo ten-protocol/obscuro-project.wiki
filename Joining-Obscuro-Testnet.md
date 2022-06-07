@@ -120,9 +120,6 @@ This command downloads a test image and runs it in a container. When the contain
 
 Docker Engine is installed and running. The `docker` group is created but no users are added to it. You need to use `sudo` to run Docker commands. 
 
-### Create the docker-compose file
-_PLACEHOLDER_ Required?
-
 ## Start Edgeless Database
 _PLACEHOLDER_
 
