@@ -149,6 +149,8 @@ _PLACEHOLDER_
 
      `sudo docker run -e OE_SIMULATION=0 --privileged -v /dev/sgx:/dev/sgx -p XXX:11000/tcp obscuro_enclave --hostID YYY --address :11000`
 
+**TODO:** enable attestation
+
 ## Start Host
 _PLACEHOLDER_
 
@@ -163,7 +165,6 @@ _PLACEHOLDER_
 Images, containers, volumes, or customized configuration files on your host are not automatically removed. To delete all images, containers, and volumes:
 
      sudo rm -rf /var/lib/docker
-
      sudo rm -rf /var/lib/containerd
 
 You must delete any edited configuration files manually.
