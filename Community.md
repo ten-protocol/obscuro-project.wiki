@@ -1,4 +1,4 @@
-# Contributions
+# 👷‍♀️ Contributions 👷‍♂️
 
 Obscuro will evolve to be *the* solution for privacy on Ethereum through the strength and dedication of the Obscuro community. 
 
