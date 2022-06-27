@@ -1,7 +1,7 @@
 ## Knowledgebase
 #### [FAQs](https://github.com/obscuronet/obscuro-project/wiki/Obscuro-Knowledgebase#faq)
 ## Community
-#### [How you can help](https://github.com/obscuronet/obscuro-project/wiki/Community)
+#### [Making Contributions](https://github.com/obscuronet/obscuro-project/wiki/Community)
 ## Designs and Thinking
 #### [Whitepaper](https://github.com/obscuronet/obscuro-project/wiki/Obscuro-Whitepaper)
 #### [Tokenomics Proposal](https://github.com/obscuronet/obscuro-project/wiki/Tokenomics)
