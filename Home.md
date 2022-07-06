@@ -12,11 +12,11 @@
 
 
 #### Privacy Matters
-> With close to a trillion USD of token value locked on public blockchains today it has proven to be the decentralized platform that can support real business transactions. Yet it has not been able to attract real-world assets.
+> Obscuro brings privacy to the Ethereum ecosystem. With Obscuro, developers gain privacy as a default and can selectively choose what to reveal. Privacy will bring a net new set of capabilities to existing Dapps with no changes required and unlock a new generation of Dapps.
 > 
-> Privacy is the key feature holding back exponentially larger real-world assets that would greatly benefit from the decentralization and smart contracts Ethereum provides. This opportunity represents the next wave of growth for blockchain. Foreign exchange alone is $6 trillion of transactions daily, as an example.
+> Existing Dapps can immediately leverage full smart contract privacy. Current privacy solutions focus on transfer shielding, hiding parties, amounts and accounts of transactions. Obscuro goes much further enabling private execution of contracts including full encryption of the ledger and execution of the contract where even a node operator is unable to see the data and logic. Even the bytecode itself is encrypted allowing for IP protection.
 > 
-> Existing Dapps, and users, would see immediate benefits from an L2 that brings privacy, unlocking new capabilities for Dapps with a new primitive. Privacy by default allows for a whole new category of capabilities for the DeFi, Games, NFT and other Dapps that drive most of the transactions on ledger today.
+> In the near term, we believe privacy will bring new capabilities to existing users and Dapps that will eliminate MEV and unlock dark pools, auctions, hidden game maps and a variety of other capabilities. In the long term, we believe privacy is the key feature holding back exponentially larger real-world assets that would greatly benefit from the decentralization and smart contracts Ethereum provides.
 
 #### Technology
 > Obscuro achieves privacy using Trusted Execution Environments (TEEs), specifically Intel’s SGX. This technology has been proven over the last decade to be a reliable means of ensuring privacy with full computational capabilities.
