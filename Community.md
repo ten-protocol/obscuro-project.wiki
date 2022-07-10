@@ -58,7 +58,7 @@ Take a look. If you spot something you would like to take on then reach out to t
 
 **Write tests:** submit PRs to robustly test Obscuro code
 
-**Bug bounty:** go bug hinting and, for example, challenge / deep dive into the POBI logic to find edge cases
+**Bug bounty:** go bug hunting and, for example, challenge / deep dive into the POBI logic to find edge cases
 
 **Improve website:** enrich the UX / UI of the Obscuro website to make it more compelling and easier for visitors to consume information
 
